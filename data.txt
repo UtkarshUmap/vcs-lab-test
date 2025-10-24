@@ -1,1 +1,2 @@
 This is data.txt file
+Second line appended to data.txt
