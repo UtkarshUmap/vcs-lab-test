@@ -1,1 +1,3 @@
 This is info.txt file
+Changed info.txt
+The into.txt file again changed to test amend command
